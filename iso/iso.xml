@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<iso_project>
+	<track type="data">
+		<identifiers
+			system			="PLAYSTATION"
+			volume			="SMB3PS1"
+			volume_set		="SMB3PS1"
+			publisher		="GIGAWERTS"
+			data_preparer	="SMBD3PS1"
+			application		="PLAYSTATION"
+			copyright		="README.TXT;1"
+		/>
+		<directory_tree>
+			<file name="SYSTEM.CNF"	type="data" source="${PROJECT_SOURCE_DIR}/iso/system.cnf" />
+			<file name="SMB3PS1.EXE"	type="data" source="smb3ps1.exe" />
+			<file name="ASSETS.BIN"	type="data" source="${PROJECT_SOURCE_DIR}/build/assets.bin" />
+			<dummy sectors="2048"/>
+		</directory_tree>
+	</track>
+</iso_project>

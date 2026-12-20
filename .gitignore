@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.bin
+*.cue
+*.iso
+*.elf
+*.exe
+*.map
+*.o
+*.obj
+
+# Original game resources (not redistributable, provided separately)
+assets_src/
+
+# Editor / OS clutter
+*.swp
+*~
+.DS_Store
